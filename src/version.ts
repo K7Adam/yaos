@@ -12,4 +12,4 @@ export const SERVER_MIN_COMPATIBLE_PLUGIN_VERSION_FOR_SERVER = "1.3.3";
 // against the server's and render an actionable "your server is too old" /
 // "your plugin is too old" message instead of a bare WebSocket failure.
 // `scripts/guard-schema-version.mjs` enforces that the two stay in lockstep.
-export const SERVER_SCHEMA_VERSION = 3;
+export const SERVER_SCHEMA_VERSION = 2;
